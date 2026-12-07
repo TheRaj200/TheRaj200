@@ -29,29 +29,6 @@ Full Stack Developer with 2+ years of end-to-end ownership experience in startup
 
 <p><code>291 contributions</code> · <code>1 day streak</code></p>
 
-## Infrastructure shipped
 
-- **[Research-theme-project](https://github.com/TheRaj200/Research-theme-project)** — new project  Research-theme-project · ⭐ 0
-- **[ochi](https://github.com/TheRaj200/ochi)** — Featured public work · ⭐ 0
-- **[Food-Recipe](https://github.com/TheRaj200/Food-Recipe)** — Featured public work · ⭐ 0
-- **[harmony](https://github.com/TheRaj200/harmony)** — Harmony is a modern, visually stunning product showcase web application designed to deliver a delightful user experience. Featuring a beautiful animated loading screen, smooth transitions, and interactive product details, Harmony blends elegant design with seamless performance. Users can explore premium products · ⭐ 0
-- **[chatbot-frontend](https://github.com/TheRaj200/chatbot-frontend)** — Featured public work · ⭐ 0
-- **[chatbot-backend](https://github.com/TheRaj200/chatbot-backend)** — Featured public work · ⭐ 0
 
-## Platform toolkit
 
-<p><code>theraj200@github:~$ toolbox --list</code></p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=theraj200&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F102717203%3Fu%3D91ffc09c9cc522c61a4bad07b3824a6a8a6da438%26v%3D4" alt="theraj200 stack visual" />
-</p>
-
-## Keep it moving
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=theraj200&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F102717203%3Fu%3D91ffc09c9cc522c61a4bad07b3824a6a8a6da438%26v%3D4" alt="theraj200 social visual" />
-</p>
-
-<a href="https://github.com/theraj200">GitHub</a>
-
-<p align="center"><sub>Raj Chaurasiya · DevOps profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
