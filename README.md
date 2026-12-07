@@ -6,20 +6,6 @@
 
 **Raj Chaurasiya** · Frontend or full-stack engineer
 
-## Operating principles
-
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = Gwalior, Madhya Pradesh, India
-PUBLIC_REPOS = 50
-COMMUNITY   = 3 followers</code></pre>
-
-Full Stack Developer with 2+ years of end-to-end ownership experience in startup environments. Independently built and deployed 5+ live production applications 
-
-## Uptime in motion
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=theraj200&theme=github-dark" alt="theraj200 contribution activity" />
-</p>
 
 ## Service signals
 
